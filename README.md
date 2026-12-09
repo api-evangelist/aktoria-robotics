@@ -76,21 +76,29 @@ Everything profiled for Aktoria Robotics is published on APIs.io rather than in 
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Aktoria Robotics Authentication](https://apis.io/security/aktoria-robotics/aktoria-robotics-authentication/)
 - [Aktoria Robotics Domain Security](https://apis.io/security/aktoria-robotics/aktoria-robotics-domain-security/)
+- [Aktoria Robotics Trust Center](https://apis.io/security/aktoria-robotics/aktoria-robotics-trust-center/)
+- [Aktoria Robotics Vulnerability Disclosure](https://apis.io/security/aktoria-robotics/aktoria-robotics-vulnerability-disclosure/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://aktoria.com/)
+- [Documentation](https://docs.aktoria.com/)
+- [Getting started](https://docs.aktoria.com/quickstart/)
+- [Terms of service](https://aktoria.com/terms.html)
+- [Privacy policy](https://aktoria.com/privacy.html)
+- [GitHub](https://github.com/aktoria-robotics)
 
 ## API Evangelist rating
 
-**Kin Score 4.1** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 3.3** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -101,7 +109,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 1.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -117,15 +125,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aktoria-robotics/](https://apis.io/providers/aktoria-robotics/).
 
